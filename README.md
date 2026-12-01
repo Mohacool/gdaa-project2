@@ -9,6 +9,6 @@ Cleaned dataset of 271 Roman amphitheatres, made in Project 1 (ETL pipeline) and
 Original data: The Roman Amphitheaters project (S. Heath, public domain), https://github.com/roman-amphitheaters/roman-amphitheaters
 
 ## Load it in R
-url <- "https://raw.githubusercontent.com/<username>/gdaa1001-project2/main/amph_clean.rds"
+url <- "https://raw.githubusercontent.com/mohacool/gdaa1001-project2/main/amph_clean.rds"
 download.file(url, here::here("data", "amph_clean.rds"), mode = "wb")
 amph_clean <- readRDS(here::here("data", "amph_clean.rds"))
